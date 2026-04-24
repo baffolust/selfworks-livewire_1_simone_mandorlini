@@ -6,7 +6,7 @@
         <button wire:click="decrement" class="btn btn-danger counter-button">-</button>
     </div>
     <div class="my-2">
-        <button class="btn btn-primary counter-button">+{{$myNumber}}</button>
-        <button class="btn btn-danger counter-button">-{{$myNumber}}</button>
+        <button wire:click="incrementByNumber" class="btn btn-primary counter-button">+{{$myNumber}}</button>
+        <button wire:click="decrementByNumber" class="btn btn-danger counter-button">-{{$myNumber}}</button>
     </div>
 </div>

@@ -11,9 +11,10 @@ class Counter extends Component
     public int $count;
     public int $myNumber;
 
-    public function mount(string $title, int $count){
+    public function mount(string $title, int $count, int $myNumber){
         $this->title = $title;
         $this->count = $count;
+        $this->myNumber = $myNumber;
     }
 
 
@@ -23,6 +24,14 @@ class Counter extends Component
 
     public function decrement(){
         $this->count--;
+    }
+
+    public function incrementByNumber(){
+        $this->count += $this->myNumber;
+    }
+
+    public function decrementByNumber(){
+        $this->count -= $this->myNumber;
     }
 
     public function render()
